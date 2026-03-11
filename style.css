@@ -1,0 +1,37 @@
+/* Color del fondo (cielo) y fuente estilo pixel */
+body {
+    background-color: #87CEEB; 
+    font-family: 'Courier New', Courier, monospace; 
+    margin: 0;
+    padding: 0;
+}
+
+/* El encabezado simulando un bloque de pasto */
+header {
+    background-color: #4CAF50; /* Verde pasto */
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 15px solid #5D4037; /* Café tierra */
+}
+
+/* El cuerpo de la página */
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Cajas de contenido simulando bloques */
+.bloque {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 4px solid #333;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 5px 5px 0px #00000050; /* Sombra cuadrada */
+}
+
+/* Letras de títulos en mayúsculas para darle más estilo */
+h1, h2 {
+    text-transform: uppercase;
+}
